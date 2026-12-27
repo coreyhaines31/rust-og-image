@@ -12,6 +12,9 @@ readme = "README.md"
 name = "og_image"
 path = "src/lib.rs"
 
+[[bin]]
+name = "og-image"
+path = "src/main.rs"
 
 [dependencies]
 miniz_oxide = "0.8"
