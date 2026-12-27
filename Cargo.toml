@@ -1,0 +1,20 @@
+[package]
+name = "og-image"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "Writes 1200x630 Open Graph PNG images from a title, subtitle and colors"
+license = "MIT"
+repository = "https://github.com/coreyhaines31/rust-og-image"
+readme = "README.md"
+
+[lib]
+name = "og_image"
+path = "src/lib.rs"
+
+
+[dependencies]
+
+# Drawing loops over every pixel; unoptimized builds make the tests about ten times slower.
+[profile.dev]
+opt-level = 1
